@@ -1,0 +1,1 @@
+#REDIRECT [[https://github.com/ClydeDz/sass-snippet-pack/wiki/start]]
