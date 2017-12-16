@@ -1,0 +1,1 @@
+Sass Snippet Pack Copyright © 2017 [Clyde D'Souza](https://clydedsouza.net)
