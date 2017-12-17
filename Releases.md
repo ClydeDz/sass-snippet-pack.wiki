@@ -1,2 +1,1 @@
-## Version 1.0.0
-### December 17, 2017
+Visit the [release history page on GitHub](https://github.com/ClydeDz/sass-snippet-pack/releases) for further details.
