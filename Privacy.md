@@ -1,1 +1,3 @@
-TODO
+The [Sass Snippet Pack Visual Studio Extension](https://marketplace.visualstudio.com/items?itemName=clydedsouza.SassSnippetVsixExtension) doesn't ask or store any of your personal data. You can download and consume the product like any other apps available in the [Marketplace](https://marketplace.visualstudio.com/vs).
+
+The [Sass Snippet Pack Website](https://clydedz.github.io/sass-snippet-pack/) uses Google Analytics to get insights on the number of visitors but doesn't store or use your personal data. For more information on how Google Analytics works, visit their [terms and conditions page here](https://www.google.com/analytics/terms/us.html).
